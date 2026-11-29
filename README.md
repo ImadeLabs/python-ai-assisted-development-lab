@@ -27,7 +27,7 @@ Activate the environment:
 
 **macOS/Linux**
 ```bash
-source .venvenv/bin/activate
+source source .venv/bin/activate
 ```
 
 Install dependencies:
